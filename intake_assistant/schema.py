@@ -1,4 +1,21 @@
-"""Field definitions and input validation for the synthetic intake form."""
+"""
+File: schema.py
+
+Purpose:
+This file defines the field specifications and input validation rules for the
+Patient Intake Assistant. It provides canonical field names, prompts, labels,
+choice values, aliases, length limits, and validation behavior.
+
+Command to run this file from the project root:
+This file is part of the application and is imported by other modules. To run
+the complete intake assistant, use:
+python -m intake_assistant.app
+
+Expected result:
+The module supplies validated, canonical field values to the intake flow.
+It rejects empty values, unsupported choices, excessively long text, and
+unsupported control characters.
+"""
 
 from dataclasses import dataclass
 import re
