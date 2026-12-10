@@ -1,3 +1,8 @@
+"""Tests for schema.py
+
+Run this test file from the project root with:
+    python -m unittest discover -s tests -p test_schema.py -v
+"""
 import unittest
 
 from intake_assistant.schema import normalize_field_label, validate_value
